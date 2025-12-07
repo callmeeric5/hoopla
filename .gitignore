@@ -12,6 +12,6 @@ wheels/
 # Files
 /data/
 .env
-
+cache/
 #Mac
 .DS_Store
